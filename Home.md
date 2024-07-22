@@ -18,7 +18,7 @@ When we would like to put attention on something, we can use blockquotes. For ex
 >>
 >>> I have **cats** that depend on me, especially that I'll give them *the food* ;-)
 
-(![Delia](Delia.HEIC)
+![Delia, one of my cats](https://github.com/Amber1331/First-Portfolio/blob/main/Delia.jpg)
 
 ### How to attach the video from YT to Wiki's article?
 

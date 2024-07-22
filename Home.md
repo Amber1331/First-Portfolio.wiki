@@ -34,4 +34,4 @@ Links might be tricky sometimes. For example, I would like you to [give link](ht
 
 But I would like to use link to open www page in new tab. What I should do then? We have to use HTML for such operation. 
 
-When I want to give you <a href="https://www.diki.pl/" target="_blank"> translation page.</a>
+When I want to give you <a href="https://www.diki.pl/" target="_blank"> translation page.</a>  [I'll give you](https://www.diki.pl/){:target="_blank"} new ways to do so.

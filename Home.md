@@ -28,6 +28,9 @@ When we would like to put attention on something, we can use blockquotes. For ex
 </a>
 </div>
 
+And, for example, can we do it in an anotrher way?
+
+
 
 
 ##### How to use links?

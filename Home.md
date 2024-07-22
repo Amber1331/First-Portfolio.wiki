@@ -10,13 +10,13 @@ When we would like to put attention on something, we can use blockquotes. For ex
 
 > I need this to get a job. But Why I need a job?
 >
-> I need it because I need to pay for everything. It is just how the world exist.
+> I need it because I need to pay for everything. It is just how the world exists.
 >
->> This is my passion (writing). I feel sick when I don't write and I have to have a source in which I can put my creativity.
+>> - This is my passion (writing). I feel sick when I don't write and I have to have a source in which I can put my creativity.
 >>
->>> This is how I can realize myself.
->>>
->>>> I have cats that depend on me, especially that I give them food ;-)
+>> - This is how I can realize myself.
+>>
+>>> I have **cats** that depend on me, especially that I'll give them *the food* ;-)
 
 ### How to attach the video from YT to Wiki's article?
 

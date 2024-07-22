@@ -20,12 +20,14 @@ When we would like to put attention on something, we can use blockquotes. For ex
 
 <img src="https://github.com/Amber1331/First-Portfolio/blob/main/Delia.jpg" width="80" height="80">
 
-### How to attach the video from YT to Wiki's article?
+### [How to attach the video from YT to Wiki's article?](#how-to-format-the-text)
 
 ##### How to use links?
 
 How to create a internal link?
 
-This is a link after ID. E.g. I want to link to HEADINGS, then I use it for [How to format the text?](#How-to-format-the-text?)
+This is a link after ID. E.g. I want to link to HEADINGS, then I use it for [How to use links?](#how-to-format-the-text)
 
 How to use external links? 
+
+Links might be tricky sometimes. For example, I would like you to [give link](https://www.diki.pl/) fo a translation page. 

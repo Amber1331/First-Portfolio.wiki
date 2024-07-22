@@ -22,6 +22,11 @@ When we would like to put attention on something, we can use blockquotes. For ex
 
 ### [How to attach the video from YT to Wiki's article?](#how-to-format-the-text)
 
+<div align="left">
+<a href="https://www.youtube.com/watch?v=QCjiBGK2PCA&t=459s">
+<img src="https://github.com/user-attachments/assets/af89aede-2a1e-4818-99d7-c4be551e2d04" style"width:100%;">
+</a>
+</div>
 
 
 

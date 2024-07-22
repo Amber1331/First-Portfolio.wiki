@@ -1,0 +1,27 @@
+# How to write a Wiki article on GitHub?
+
+Wiki articles are as much important as other styles of editing and poblishing texts. We have WordPress or WhitePress, nevertheless the Wiki tool is created for the specific goals. Which ones? That is (not very) tough question. In general, people connected with the software and technical matters need to use Wiki Editor. How to use it? What are the best ways to envelop yourself in using Wiki Editor?
+
+## How to format the text?
+
+Formatting text in Wiki's article might be compelling sometimes. We can **bold** some parts of article's text, or make it be *italic*. When is needed, we can use ***both styles of formatting***.
+
+When we would like to put attention on something, we can use blockquotes. For example:
+
+> I need this to get a job. But Why I need a job?
+>
+> I need it because I need to pay for everything. It is just how the world exist.
+>
+>> This is my passion (writing). I feel sick when I don't write and I have to have a source in which I can put my creativity.
+>>
+>>> This is how I can realize myself.
+>>>
+>>>> I have cats that depend on me, especially that I give them food ;-)
+
+### How to attach the video from YT to Wiki's article?
+
+##### How to use links?
+
+How to create a internal link?
+
+How to use external links? 

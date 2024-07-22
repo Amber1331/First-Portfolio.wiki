@@ -32,4 +32,6 @@ How to use external links?
 
 Links might be tricky sometimes. For example, I would like you to [give link](https://www.diki.pl/) fo a translation page. 
 
-But I would like to use link to open www page in new tab. What I should do then? We have to use HTML for such operation. When I want to <a href="https://www.diki.pl/" target="_blank">give</a> you a translation page 
+But I would like to use link to open www page in new tab. What I should do then? We have to use HTML for such operation. 
+
+When I want to <a href="https://www.diki.pl/" target="_blank">give</a> you a translation page 

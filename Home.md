@@ -18,6 +18,8 @@ When we would like to put attention on something, we can use blockquotes. For ex
 >>
 >>> I have **cats** that depend on me, especially that I'll give them *the food* ;-)
 
+[Delia, one of my cats](
+
 ### How to attach the video from YT to Wiki's article?
 
 ##### How to use links?

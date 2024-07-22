@@ -24,13 +24,16 @@ When we would like to put attention on something, we can use blockquotes. For ex
 
 <div align="left">
 <a href="https://www.youtube.com/watch?v=QCjiBGK2PCA&t=459s">
-<img src="https://github.com/user-attachments/assets/af89aede-2a1e-4818-99d7-c4be551e2d04" style"width:100%;">
+<img src="https://github.com/user-attachments/assets/af89aede-2a1e-4818-99d7-c4be551e2d04" style="width:100%;">
 </a>
 </div>
 
 And, for example, can we do it in an anotrher way?
-
-
+<div align="left">
+<a href="https://www.youtube.com/watch?v=QCjiBGK2PCA&t=459s">
+<img src="https://private-user-images.githubusercontent.com/172521524/350940419-57b7bbe1-13a5-4a06-99c7-8d9f41a26f0e.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE2NDY4OTgsIm5iZiI6MTcyMTY0NjU5OCwicGF0aCI6Ii8xNzI1MjE1MjQvMzUwOTQwNDE5LTU3YjdiYmUxLTEzYTUtNGEwNi05OWM3LThkOWY0MWEyNmYwZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNzIyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDcyMlQxMTA5NThaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mNzE1MWE1ZjQzNzE2NWNlZDlkMTdlODE0M2IwNzIxNTQ1MjUxMDc4NTY4MmE2ODM1MzAyYjBiZjU3NjhkNDQ4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.NrXYw8rV5G8v2fMSYG4H8AkhmG8jgQvghwFF4_aRzzg" style="width:80%;">
+</a>
+</div>
 
 
 ##### How to use links?

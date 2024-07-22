@@ -26,6 +26,6 @@ When we would like to put attention on something, we can use blockquotes. For ex
 
 How to create a internal link?
 
-This is a link after ID. E.g. I want to link to HEADINGS, then I use it for [How to format the text?](##How-to-format-the-text?)
+This is a link after ID. E.g. I want to link to HEADINGS, then I use it for [How to format the text?](#How-to-format-the-text?)
 
 How to use external links? 
